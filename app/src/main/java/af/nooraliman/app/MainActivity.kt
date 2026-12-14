@@ -16,7 +16,7 @@ class MainActivity : Activity() {
         page.settings.domStorageEnabled = true
         page.webViewClient = WebViewClient()
         page.setBackgroundColor(Color.rgb(5, 48, 37))
-        page.loadUrl("file:///android_asset/index.html")
+        page.loadUrl("file:///android_asset/website/index.html")
         setContentView(page)
     }
 }
